@@ -8,7 +8,7 @@
 [![Win32](https://img.shields.io/badge/Win32-native-0078D4?style=for-the-badge&logo=windows&logoColor=white)](#architecture)
 [![Direct2D](https://img.shields.io/badge/Direct2D-DirectComposition-22D3EE?style=for-the-badge)](#architecture)
 [![Windows 11](https://img.shields.io/badge/Windows-11-0078D4?style=for-the-badge&logo=windows11&logoColor=white)](#why-deskgrid)
-[![License](https://img.shields.io/badge/license-TBD-lightgrey?style=for-the-badge)](#license)
+[![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](#license)
 
 **English** · [中文](#deskgrid-中文)
 
@@ -292,11 +292,10 @@ build\DeskGrid.exe
 - [ ] Installer or portable zip via GitHub Releases
 - [ ] Make the test scratch directory configurable (`test_storage` currently writes to a fixed path)
 - [ ] English UI strings (the in-app menus are currently Chinese)
-- [ ] Choose and add a license
 
 ## License
 
-License: **TBD** — no license has been chosen yet, so all rights are reserved by default until one is added.
+Released under the [MIT License](LICENSE).
 
 ---
 
@@ -386,8 +385,7 @@ build.cmd
 - [ ] 通过 GitHub Releases 发布安装包或便携版
 - [ ] 测试临时目录可配置
 - [ ] 英文界面文案（当前菜单为中文）
-- [ ] 选定并添加开源许可证
 
 ## 许可证
 
-**待定** —— 尚未选择许可证，在添加之前默认保留所有权利。
+本项目基于 [MIT 许可证](LICENSE) 开源。
