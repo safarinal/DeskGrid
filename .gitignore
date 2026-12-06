@@ -1,0 +1,41 @@
+# --- Build output ---------------------------------------------------------
+build/
+out/
+cmake-build-*/
+.vs/
+.vscode/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.res
+*.log
+
+# --- CMake caches / generated files --------------------------------------
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CMakeUserPresets.json
+compile_commands.json
+Makefile
+*.ninja
+.ninja_*
+
+# --- Runtime user data (NEVER commit) -------------------------------------
+# DeskGrid stores window layout, config and the "vault" of moved desktop
+# items in a `data/` folder next to the executable.
+data/
+vault/
+layout.json
+*.layout.json
+dock*.json
+config*.json
+
+# --- OS / editor noise ------------------------------------------------------
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.user
+*.suo
